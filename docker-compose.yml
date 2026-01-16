@@ -11,4 +11,4 @@ services:
 
     volumes:
       - ./config:/app/config:ro
-      - /home/kafkaproducer/test_log_file:/data/logs:ro
+      - /home/kafkaproducer/test_log_file:/data/logs
