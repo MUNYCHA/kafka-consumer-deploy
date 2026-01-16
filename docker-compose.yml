@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  consumer:
+    image: munycha/kafka-consumer:1.0.0
+    container_name: kafka-consumer
+    restart: unless-stopped
+
+    environment:
+      TZ: Asia/Phnom_Penh
+
+    volumes:
+      - ./config:/app/config:ro
+      - /home/kafkaproducer/test_log_file:/data/logs:ro
